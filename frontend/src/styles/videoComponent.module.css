@@ -1,0 +1,96 @@
+.meetVideoContainer {
+    position: relative;
+    height: 100vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+}
+
+.meetUserVideo {
+    position: absolute;
+    bottom: 12vh;
+    left: 2vw;
+    height: 22vh;
+    width: auto;
+    border-radius: 12px;
+    border: 2px solid #ffffff30;
+    box-shadow: 0 0 10px #00000070;
+}
+
+.buttonContainers {
+    position: absolute;
+    bottom: 2vh;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    z-index: 20;
+}
+
+.buttonContainers svg {
+    font-size: 2.6rem;
+    color: white;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.buttonContainers svg:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+/*    Conference View (multi-user) */
+.conferenceView {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    margin-right: 32vw;
+    /* leave space for chat sidebar */
+    transition: margin 0.3s ease;
+}
+
+.conferenceView video {
+    width: 40vw;
+    height: auto;
+    border-radius: 12px;
+    background: #1f2937;
+    object-fit: cover;
+}
+
+/* Chat Room */
+.chatRoom {
+    position: absolute;
+    height: 90vh;
+    right: 0;
+    background: white;
+    border-radius: 10px;
+    width: 30vw;
+    padding-inline: 20px;
+}
+
+.chatContainer {
+    position: relative;
+    height: 100%;
+}
+
+
+.chattingArea {
+    position: absolute;
+    bottom: 0;
+}
+
+.chattingArea button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.8rem 1.2rem;
+    margin-left: 0.8rem;
+    cursor: pointer;
+}
